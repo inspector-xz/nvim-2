@@ -1,0 +1,54 @@
+*mykeymap* 
+
+##. NVIM-TREE
+
+- <C-]>       : NvimTreeChangeDir - Change directory
+- a           : NvimTreeCreate - Create file or folder (append / for folder)
+- r           : NvimTreeRename - Rename file or folder
+- x           : NvimTreeCut - Cut file or folder
+- c           : NvimTreeCopy - Copy file or folder
+- y           : NvimTreeCopyText - Copy selected text
+- <A-b>       : NvimTreeToggle - Toggle the NvimTree file explorer
+
+##. Folding Code
+
+I. Normal mode:
+- zk          : Close the fold
+- zK          : Close all folds
+- zo          : Open the fold
+- zO          : Open all folds
+
+##. BufferLine
+
+I. Normal mode:
+- zm          : BufferLinePick - Pick a buffer
+- <A-l>       : BufferLineCycleNext - Switch to the next buffer
+- <A-h>       : BufferLineCyclePrev - Switch to the previous buffer
+
+II. Insert mode:
+- <A-l>       : BufferLineCycleNext - Switch to the next buffer
+- <A-h>       : BufferLineCyclePrev - Switch to the previous buffer
+
+##. Telescope
+
+- <C-p>       : Telescope find_files - Open Telescope file finder
+- <Leader>tt  : Telescope - Open Telescope
+- <Leader>nt  : Telescope notify - Open Telescope notify
+
+##. Other Mappings
+
+- jk          : <Esc> - Exit insert mode
+- <C-h>       : wincmd h - Move to the left split
+- <C-j>       : wincmd j - Move to the below split
+- <C-k>       : wincmd k - Move to the above split
+- <C-l>       : wincmd l - Move to the right split
+
+- <C-Up>      : resize +2 - Increase window height
+- <C-Down>    : resize -2 - Decrease window height
+- <C-Left>    : vertical resize -2 - Decrease window width
+- <C-Right>   : vertical resize +2 - Increase window width
+
+##. Write
+- <Leader>qq  : w! | bd - Save and close current buffer
+- <Leader>Q   : wq! - Save and quit
+- <Leader>ff  : w! - Save file

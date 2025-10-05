@@ -1,0 +1,55 @@
+*myregex* 
+
+
+I. Match 
+
+1. match character 
+
+A.  /words         : matching words
+B.  /words\c       : matching words case unsensitive (Words, wordS, woRdS, etc)
+C.  /words\?       : matching word or words if there.
+D.  /words\?\c     : matching word or words if there case unsensitive.
+
+2. match and manipulating character or words to another character or words
+
+A. :%s/words/ada/      : change words to ada! 
+B. :%s/words/ada/g     : change words to ada globaly
+C. :%s/Words/ada/gi    : change case-insensitive (words, Words, wORds,etc) globaly.
+
+2. match and delete those line.
+
+A. :g/words/d          : delete line that contains words
+
+
+II. Advanced Match: Look Around
+
+Look around dalam regular expression adalah fitur yang memungkinkan pencarian berdasarkan konteks di sekeliling pola
+tanpa menyertakannya dalam hasil. Ada dua jenis utama: lookahead (memeriksa apakah pola tertentu yang dicari dibelakang
+string) dan lookbehind (memeriksa apakah pola tertentu yang dicari didepan string selanjutnya). Ingin delve lebih dalam tentang salah satu jenisnya?
+
+1. Look behind = lihat kebelakang, lihat character atau string sebelumnya!
+a. echo "123abc" | grep -Po '(?<=^123).*' 
+output: abc
+ket   : mencari char atau string yang teks sebelumnya berawalan (^) dari 123.
+
+2. Negatif Look behind.
+a. echo "merahmuda adalah warna yang bagus, tetapi mudi tidak menyukainya" | grep -Po '(?<!merah)mud.'
+output: mudi
+ket   : mencari char atau string (mud.) yang sebelumnya tidak memiliki kata merah, oleh karena hal itu muda tidak
+        ter match dikarenakan kata / char sebelumnya terdapat kata merah, sedangkan mudi tidak.
+
+3. Look Ahead = lihat kedepan.
+
+a. echo "123abc" | grep -Po '\d+(?=abc)'
+output : 123
+ket    : mencari char atau string angka tak terputus \d+ yang string didepan selanjutnya adalah abc
+
+4. Negatif Look Ahead.
+
+a. echo "123abc" | grep -Po '\d+(!=abc)'
+output :
+ket    : mencari char atau angka tak terputus yang string selanjutnya bukan abc. pada contoh diatas dikarenakan string
+			selanjutnya adalah abc, maka 
+
+
+
